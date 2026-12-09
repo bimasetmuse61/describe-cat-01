@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "At 4 a.m. my tabby parks himself on my chest, purrs like a broken "
-    "fridge, and fines me one sock for the crime of sleeping in."
+    "fridge, and fines me one sock for the crime of sleeping in my own bed."
 )
 
 
